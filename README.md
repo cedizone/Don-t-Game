@@ -1,44 +1,40 @@
 # Gambling Simulator
-The Gambling Simulator is a C++ program that helps users avoid wasting their money on gambling. The program allows users to play a gambling game without putting any actual money on it. Instead, users can simulate the game and see how much money they would have lost if it were a real gambling game.
 
-## Getting Started
+**See what gambling feels like, without paying for it**
 
-1. Clone the repository to your local machine.
+## What it is
 
-2. Navigate to the repository directory and compile the program with the following command:
+A number-guessing betting game, written in C++, that uses pretend money.
 
+## The problem it solves
 
-Copy code
-```
-g++ -o simulator main.cpp
-```
+Gambling is easy to start and hard to judge from the inside. A game with no real money lets someone feel how quickly a balance moves, before it costs them anything.
 
+## How it works
 
+1. The player enters a name and a starting balance.
+2. Each round, the player places a bet and guesses a number from 1 to 10.
+3. The computer draws a random number.
+4. A correct guess adds ten times the bet. A wrong guess loses the bet.
+5. The game shows the new balance and stops when the money runs out.
 
-3. Run the program with the following command:
+## What you need
 
+- **Language:** C++
+- **Compiler:** Visual Studio on Windows, or g++ on a Mac or Linux
+- **Files:** `Week6_2.cpp` for the game, and `player.cpp` and `player.h` for the player
 
-Copy code
-```
-./simulator
+## Build it yourself
 
-```
+1. Clone the repository.
+2. On Windows, open the project in Visual Studio and press Run.
+3. On a Mac or Linux, run `g++ Week6_2.cpp player.cpp -o simulator` and then `./simulator`.
+4. The screen-clearing command is made for Windows. On other systems, change `cls` to `clear` in both files.
 
+## What I would change
 
-## Usage
-Once you have the program running, you can use the following commands to simulate a gambling game:
+The game is too kind. With one chance in ten and a win worth ten bets, the average player slowly gains money. Real games pay less than the true odds. My Betting Odds Simulation shows what happens then.
 
-- bet <amount>: Place a bet of the specified amount on the gambling game.
+---
 
-- play: Play the gambling game.
-
-- cashout: Cash out any winnings from the gambling game.
-
-- reset: Reset the gambling game.
-
-- exit: Exit the program.
-
-The program will keep track of the user's balance and display it after each round of the gambling game. The program will also show the user how much money they would have lost if it were a real gambling game.
-
-License
-This project is licensed under the Ebenezer Mensah License - see the LICENSE file for details.
+More of my work: [ebenezermensah.com](https://ebenezermensah.com/projects/)
